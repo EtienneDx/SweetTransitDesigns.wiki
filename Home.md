@@ -28,6 +28,22 @@ This design uses normal signals on the outsides, and chain signals on the inside
 
 This design uses normal signals on the outsides, and chain signals on the inside. Doing so ensure a train can only start crossing (and cutting another one's road) if it has space to get out of the way.
 
+### Crossings with bridges
+
+A lot more efficient, these designs limit how trains might have to stop while waiting for another one to cross.
+
+#### T crossing with bridge
+
+![image](https://user-images.githubusercontent.com/32039535/173252832-94f9ef4a-17d8-45f0-bafc-ed7bc52fd998.png)
+
+This crossing has no actual path getting cut, thus all signals are normal ones.
+
+#### X crossing with bridges
+
+![image](https://user-images.githubusercontent.com/32039535/173252893-c5aa05fc-dc68-4ee2-971c-7ea598e120d8.png)
+
+Same principle, as no path is being cut by another, all signals are normal ones.
+
 ### Stations
 
 #### one way 2-platforms station
@@ -47,5 +63,11 @@ The design is the same as above, with the addition of a chain signal in between 
 ![image](https://user-images.githubusercontent.com/32039535/173252543-d332e262-49f9-495e-80d5-8e8d59bc6416.png)
 
 This station is a bit more complex, and allows trains coming from either direction to get on either platform, and leave using the right path. The crossing before the station allows one train to get in on the right platform whil one get out from the left. Signals into the platforms and out to the network are normals, other ones are chain.
+
+#### 2-way 4-platforms station
+
+![image](https://user-images.githubusercontent.com/32039535/173252730-996f9bf2-d52c-47db-82c1-2b7247755c93.png)
+
+Same concept as above, and same logic for the signals. This design allows 4 trains coming from either directions to access the station (or pass through without stoping).
 
 
