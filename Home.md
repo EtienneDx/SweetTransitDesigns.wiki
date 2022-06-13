@@ -64,6 +64,8 @@ The design is the same as above, with the addition of a chain signal in between 
 
 This station is a bit more complex, and allows trains coming from either direction to get on either platform, and leave using the right path. The crossing before the station allows one train to get in on the right platform whil one get out from the left. Signals into the platforms and out to the network are normals, other ones are chain.
 
+**Note: one of the signals to the bottom left is placed the wrong way around. (between blue and purple line), I'll reupload the screen when I can**
+
 #### 2-way 4-platforms station
 
 ![image](https://user-images.githubusercontent.com/32039535/173252730-996f9bf2-d52c-47db-82c1-2b7247755c93.png)
