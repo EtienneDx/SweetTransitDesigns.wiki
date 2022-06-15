@@ -70,4 +70,12 @@ This station is a bit more complex, and allows trains coming from either directi
 
 Same concept as above, and same logic for the signals. This design allows 4 trains coming from either directions to access the station (or pass through without stoping).
 
+## Forward Drive, 2 independant rails
 
+### Crossings
+
+#### T crossing with bridges
+
+![image](https://user-images.githubusercontent.com/32039535/173898558-c7fac4df-74b4-4c49-ac15-723c1bbe0841.png)
+
+The ineer and outer lines are independant, and this crossing has no rails blocking each other resulting in optimal traffic
